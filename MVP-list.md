@@ -5,7 +5,7 @@ buy, sell, and collect music of every genre including podcasts, comedy, and audi
 **1. Hosting on Heroku ( 07/27/2020: 1 day )**
 
 **2. Creating Sign up, Sign in, & Log in options with demo feature** 
-**as well as option to preselect music preferences ( 07/29/2020: 2 days )**
+**( 07/29/2020: 2 days )**
   * Demo feature to peruse site without signing in
   * Sign up as a fan to access different set of features
   * Use error messages to validate login and signup
