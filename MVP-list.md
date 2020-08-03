@@ -6,13 +6,13 @@ buy, sell, and collect music of every genre including podcasts, comedy, and audi
 
 **2. Creating Sign up, Sign in, & Log in options with demo feature** 
 **as well as option to preselect music preferences ( 07/29/2020: 2 days )**
-  * Can buy, like, and peruse site without signing in
+  * Demo feature to peruse site without signing in
   * Sign up as a fan to access different set of features
-  * Demo features bypasses need to offer account information
+  * Use error messages to validate login and signup
 
-**3. Search Features( 08/01/2020: 3 days )**
-  * Dropdown bar with genres & styled property
-  * Search for individual songs, labels, or artists
+**3. Upload & Download Songs( 08/01/2020: 2 days )**
+  * Post a song to the site 
+  * Click a link to download song
 
 **4. Song Player( 08/04/2020: 3 days )**
   * Create UI to play song, pause song
@@ -23,8 +23,8 @@ buy, sell, and collect music of every genre including podcasts, comedy, and audi
   * Has list of albums
   * All under Music and Community tabs
 
-**6. Upload & Download Songs( 08/07/2020: 2 days )**
-  * Post a song to the site 
-  * Click a link to download song
+**6. Search Features( 08/07/2020: 3 days )**
+  * Dropdown bar with genres & styled property
+  * Search for individual songs, labels, or artists
 
 **7. Create Production README instructions( 08/08/2020: 0.5 days )**
